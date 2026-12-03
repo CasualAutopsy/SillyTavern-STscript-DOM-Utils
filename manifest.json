@@ -1,0 +1,11 @@
+{
+    "display_name": "STscript DOM Utils",
+    "loading_order": 100,
+    "dependencies": [
+        "third-party/STLibs-Parse-and-Assert"
+    ],
+    "js": "dist/main.bundled.js",
+    "author": "EquinoxPsychosis",
+    "version": "0.1.0",
+    "homePage": ""
+}
