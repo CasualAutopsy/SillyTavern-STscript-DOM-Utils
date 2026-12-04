@@ -1,6 +1,6 @@
 {
     "display_name": "STscript DOM Utils",
-    "loading_order": 100,
+    "loading_order": 20,
     "dependencies": [
         "third-party/STLibs-Parse-and-Assert"
     ],
