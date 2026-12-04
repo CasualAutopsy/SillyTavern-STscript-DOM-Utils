@@ -18,7 +18,7 @@ const {
     ARGUMENT_TYPE,
 } = SillyTavern.getContext( );
 
-export default ( ) => {
+export default async ( ) => {
 
     SlashCommandParser.addCommandObject(SlashCommand.fromProps({
         name: 'dom-trigger',
